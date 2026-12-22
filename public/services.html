@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="SOLESTYLE — footwear for every step.">
+  <title>Services | SOLESTYLE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="announcement">FREE DELIVERY ON ORDERS OVER $100 <span>✦</span> STEP INTO YOUR NEXT STORY</div>
+  <header class="header">
+    <a class="logo" href="/"><span class="logo-mark">S</span> SOLESTYLE<span class="dot">.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+    <nav class="nav" id="mainNav">
+      <a href="/">Home</a><a href="/shop.html">Shop</a><a href="/about.html">About</a><a href="/services.html">Services</a><a href="/contact.html">Contact</a>
+    </nav>
+    <div class="header-actions"><button class="cart-button" id="cartToggle">Bag <span id="cartCount">0</span></button></div>
+  </header>
+  <main>
+
+<section class="page-hero"><p class="eyebrow">HERE TO HELP</p><h1>Shopping made<br><em>simpler.</em></h1><p>Helpful store services designed to make finding and choosing your next pair easier.</p></section>
+<section class="services-grid">
+<article class="service-card"><div class="service-icon">↗</div><p class="eyebrow">01 / DELIVERY</p><h2>Delivery support</h2><p>Our demo store shows delivery details at checkout. For a real order, contact the store to confirm location, delivery cost and timing before payment.</p></article>
+<article class="service-card"><div class="service-icon">↺</div><p class="eyebrow">02 / RETURNS</p><h2>Returns guidance</h2><p>Check the size and product details before ordering. A real store should confirm its return and exchange policy with you before purchase.</p></article>
+<article class="service-card"><div class="service-icon">✦</div><p class="eyebrow">03 / PRODUCT HELP</p><h2>Choosing your pair</h2><p>Browse six categories and use search to narrow the collection. Contact us if you need help choosing a style.</p></article>
+<article class="service-card"><div class="service-icon">♡</div><p class="eyebrow">04 / CUSTOMER CARE</p><h2>Friendly support</h2><p>Use the contact page for questions about styles, sizes or availability. The current form is a front-end demo.</p></article>
+</section>
+<section class="cta-strip"><div><p class="eyebrow">READY TO FIND YOUR PAIR?</p><h2>Start with the collection.</h2></div><a class="primary-btn" href="/shop.html">Shop now ↗</a></section>
+
+  </main>
+  <footer class="footer">
+    <div><a class="logo" href="/"><span class="logo-mark">S</span> SOLESTYLE<span class="dot">.</span></a><p>Find your sole. Find your style.</p></div>
+    <div class="footer-links"><a href="/shop.html">Shop</a><a href="/about.html">About</a><a href="/services.html">Services</a><a href="/contact.html">Contact</a></div>
+    <span>© 2026 SOLESTYLE. Demo store.</span>
+  </footer>
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="drawer-head"><div><p class="eyebrow">YOUR SELECTION</p><h3>Your bag</h3></div><button id="closeCart" class="close-btn">✕</button></div>
+    <div id="cartItems" class="cart-items"><p class="empty">Your bag is waiting for its first pair.</p></div>
+    <div class="cart-bottom"><div class="subtotal"><span>Subtotal</span><b id="subtotal">$0.00</b></div><p>Checkout is a demo and does not collect payment.</p><button class="primary-btn full" id="checkoutBtn">Continue to checkout ↗</button></div>
+  </aside>
+  <div class="modal" id="checkoutModal"><button class="close-btn modal-close" id="closeModal">✕</button><p class="eyebrow">DEMO CHECKOUT</p><h3>Almost yours.</h3><p>This demo does not collect payment or submit a real order.</p><label>Your name<input id="customerName" placeholder="Full name"></label><label>Phone / WhatsApp<input id="customerPhone" placeholder="+252 ..."></label><label>Delivery address<textarea id="customerAddress" placeholder="Your delivery address"></textarea></label><button class="primary-btn full" id="placeOrder">Place demo order ↗</button><p id="checkoutMessage" class="checkout-message"></p></div>
+  <script src="/app.js"></script>
+</body></html>

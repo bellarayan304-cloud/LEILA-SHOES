@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="SOLESTYLE — footwear for every step.">
+  <title>Contact Us | SOLESTYLE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="announcement">FREE DELIVERY ON ORDERS OVER $100 <span>✦</span> STEP INTO YOUR NEXT STORY</div>
+  <header class="header">
+    <a class="logo" href="/"><span class="logo-mark">S</span> SOLESTYLE<span class="dot">.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+    <nav class="nav" id="mainNav">
+      <a href="/">Home</a><a href="/shop.html">Shop</a><a href="/about.html">About</a><a href="/services.html">Services</a><a href="/contact.html">Contact</a>
+    </nav>
+    <div class="header-actions"><button class="cart-button" id="cartToggle">Bag <span id="cartCount">0</span></button></div>
+  </header>
+  <main>
+
+<section class="page-hero"><p class="eyebrow">LET'S TALK</p><h1>We'd love to<br><em>hear from you.</em></h1><p>Questions about a product or need help finding the right category? Send us a message.</p></section>
+<section class="contact-layout"><div class="contact-info"><p class="eyebrow">CONTACT DETAILS</p><h2>We're here<br>to help.</h2><div class="contact-detail"><b>Email</b><span>hello@solestyle.example</span></div><div class="contact-detail"><b>Phone / WhatsApp</b><span>+252 — add your business number</span></div><div class="contact-detail"><b>Store hours</b><span>Set your business hours here</span></div><p class="demo-note">These are sample details. Replace them with your real business contact information before publishing.</p></div>
+<form class="contact-form" id="contactForm"><label>Your name<input name="name" required placeholder="Full name"></label><label>Email address<input type="email" name="email" required placeholder="you@example.com"></label><label>How can we help?<select name="topic"><option>Product question</option><option>Size and availability</option><option>Delivery question</option><option>Other</option></select></label><label>Your message<textarea name="message" required rows="5" placeholder="Write your message..."></textarea></label><button class="primary-btn" type="submit">Send message ↗</button><p id="contactMessage" class="form-message"></p></form></section>
+
+  </main>
+  <footer class="footer">
+    <div><a class="logo" href="/"><span class="logo-mark">S</span> SOLESTYLE<span class="dot">.</span></a><p>Find your sole. Find your style.</p></div>
+    <div class="footer-links"><a href="/shop.html">Shop</a><a href="/about.html">About</a><a href="/services.html">Services</a><a href="/contact.html">Contact</a></div>
+    <span>© 2026 SOLESTYLE. Demo store.</span>
+  </footer>
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="drawer-head"><div><p class="eyebrow">YOUR SELECTION</p><h3>Your bag</h3></div><button id="closeCart" class="close-btn">✕</button></div>
+    <div id="cartItems" class="cart-items"><p class="empty">Your bag is waiting for its first pair.</p></div>
+    <div class="cart-bottom"><div class="subtotal"><span>Subtotal</span><b id="subtotal">$0.00</b></div><p>Checkout is a demo and does not collect payment.</p><button class="primary-btn full" id="checkoutBtn">Continue to checkout ↗</button></div>
+  </aside>
+  <div class="modal" id="checkoutModal"><button class="close-btn modal-close" id="closeModal">✕</button><p class="eyebrow">DEMO CHECKOUT</p><h3>Almost yours.</h3><p>This demo does not collect payment or submit a real order.</p><label>Your name<input id="customerName" placeholder="Full name"></label><label>Phone / WhatsApp<input id="customerPhone" placeholder="+252 ..."></label><label>Delivery address<textarea id="customerAddress" placeholder="Your delivery address"></textarea></label><button class="primary-btn full" id="placeOrder">Place demo order ↗</button><p id="checkoutMessage" class="checkout-message"></p></div>
+  <script src="/app.js"></script>
+</body></html>

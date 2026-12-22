@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="SOLESTYLE — footwear for every step.">
+  <title>Shop | SOLESTYLE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="announcement">FREE DELIVERY ON ORDERS OVER $100 <span>✦</span> STEP INTO YOUR NEXT STORY</div>
+  <header class="header">
+    <a class="logo" href="/"><span class="logo-mark">S</span> SOLESTYLE<span class="dot">.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+    <nav class="nav" id="mainNav">
+      <a href="/">Home</a><a href="/shop.html">Shop</a><a href="/about.html">About</a><a href="/services.html">Services</a><a href="/contact.html">Contact</a>
+    </nav>
+    <div class="header-actions"><button class="cart-button" id="cartToggle">Bag <span id="cartCount">0</span></button></div>
+  </header>
+  <main>
+
+<section class="page-hero"><p class="eyebrow">THE FULL COLLECTION</p><h1>Find your<br><em>perfect pair.</em></h1><p>Explore 60 shoes across six categories. Search, filter and add your favorites to your bag.</p></section>
+<section class="section shop-section" id="shop">
+  <div class="section-top"><div><p class="eyebrow">60 STYLES / 6 CATEGORIES</p><h2>All footwear<span class="dot">.</span></h2></div><p class="section-desc" id="resultCount">Loading collection...</p></div>
+  <div class="shop-tools"><div class="filters" id="filters">
+    <button class="filter active" data-category="All">All shoes</button>
+    <button class="filter" data-category="Running Shoes">Running</button>
+    <button class="filter" data-category="Sneakers">Sneakers</button>
+    <button class="filter" data-category="Formal Shoes">Formal</button>
+    <button class="filter" data-category="Basketball Shoes">Basketball</button>
+    <button class="filter" data-category="Football Shoes">Football</button>
+    <button class="filter" data-category="Boots">Boots</button>
+  </div><label class="search-wrap"><span>⌕</span><input id="searchInput" type="search" placeholder="Search shoes..." /></label></div>
+  <div class="product-grid" id="productGrid"><p class="loading">Loading collection...</p></div>
+</section>
+
+  </main>
+  <footer class="footer">
+    <div><a class="logo" href="/"><span class="logo-mark">S</span> SOLESTYLE<span class="dot">.</span></a><p>Find your sole. Find your style.</p></div>
+    <div class="footer-links"><a href="/shop.html">Shop</a><a href="/about.html">About</a><a href="/services.html">Services</a><a href="/contact.html">Contact</a></div>
+    <span>© 2026 SOLESTYLE. Demo store.</span>
+  </footer>
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="drawer-head"><div><p class="eyebrow">YOUR SELECTION</p><h3>Your bag</h3></div><button id="closeCart" class="close-btn">✕</button></div>
+    <div id="cartItems" class="cart-items"><p class="empty">Your bag is waiting for its first pair.</p></div>
+    <div class="cart-bottom"><div class="subtotal"><span>Subtotal</span><b id="subtotal">$0.00</b></div><p>Checkout is a demo and does not collect payment.</p><button class="primary-btn full" id="checkoutBtn">Continue to checkout ↗</button></div>
+  </aside>
+  <div class="modal" id="checkoutModal"><button class="close-btn modal-close" id="closeModal">✕</button><p class="eyebrow">DEMO CHECKOUT</p><h3>Almost yours.</h3><p>This demo does not collect payment or submit a real order.</p><label>Your name<input id="customerName" placeholder="Full name"></label><label>Phone / WhatsApp<input id="customerPhone" placeholder="+252 ..."></label><label>Delivery address<textarea id="customerAddress" placeholder="Your delivery address"></textarea></label><button class="primary-btn full" id="placeOrder">Place demo order ↗</button><p id="checkoutMessage" class="checkout-message"></p></div>
+  <script src="/app.js"></script>
+</body></html>
